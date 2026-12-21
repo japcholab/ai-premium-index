@@ -1,0 +1,16 @@
+# 비밀 값 (GenRank 키, 공공데이터포털 키)
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# 의존성·빌드
+node_modules/
+dist/
+.wrangler/
+
+# 받아 둔 API 응답 원본 (재배포 금지 규칙 때문에 저장소에 올리지 않음)
+data/raw/
+
+.DS_Store
+Thumbs.db
